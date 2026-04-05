@@ -1,0 +1,48 @@
+@use "../utils/variables" as *;
+
+.header-container{
+    width: auto;
+    height: 89px;
+    margin: 40px;
+    border-bottom: 1px solid $grey-150;
+
+    //Tablet    
+    @media screen and (max-width: 768px) {
+        width: 688px;
+        height: 57px;
+    }
+
+    //Mobile
+    @media screen and (max-width: 375px) {
+        //margin: 24px;
+        margin: 24px;
+        width: 327.04px;
+    }
+
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        //Tablet
+        @media screen and (max-width: 768px) {
+        width: 688px;
+        margin-bottom: 24px;
+        padding-bottom: 24px;
+        }
+
+        // Mobile
+        @media screen and (max-width: 375px) {
+            width: 327.04px;
+            //margin: 24px;
+
+        }
+
+        img {
+            //Tablet
+            @media screen and (max-width: 768px) {
+            width: 113.04px;
+            }
+        }
+    }
+}

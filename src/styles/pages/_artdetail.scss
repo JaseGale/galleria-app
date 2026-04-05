@@ -1,0 +1,346 @@
+@use "../utils/variables" as *;
+
+
+#detail-container{
+    height: 624px;
+    display: flex;
+    justify-content: space-between;
+    margin: 96px 0px 80px 40px;
+
+    //Tablet
+    @media screen and (max-width: 768px) {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 688px;
+        margin: 40px;
+    }
+
+    //Mobile
+    @media screen and (max-width: 375px) {
+        width: 327px;
+        margin: 24px;
+    }
+
+
+    #image-and-info-container{
+        width: 848px;
+        height: 624px;
+        position: relative;
+
+        // Tablet     
+        @media screen and (max-width: 768px) {
+        margin-bottom: 64px;
+        width: 688px;
+        height: 560px;
+        }
+    
+        // Mobile
+        @media screen and (max-width: 375px) {
+            width: 327px;
+            height: 392px;
+            margin: 0;
+        }
+
+        #image-container{
+            display: flex;
+            align-items: end;
+            width: 475px;
+            height: 560px;
+            position: absolute;
+            z-index: 3;
+
+            // Mobile 
+            @media screen and (max-width: 375px) {
+                align-items: start;
+                width: 327px;
+                height: 280px;
+            }
+
+            #art{
+                width: 475px;
+                height: 560px;
+                object-fit: cover;
+
+                // Mobile 
+                @media screen and (max-width: 375px) {
+                    object-fit: cover;
+                    width: 327px;
+                    height: 280px;
+                }
+            }
+        }
+
+        #info-container{
+            display: flex;
+            align-items: end;
+            width: 445px;
+            height: 624px;
+            position: absolute;
+            z-index: 2;
+            margin-left: 403px;
+
+            // Tablet 
+            @media screen and (max-width: 768px) {
+                height: 366px;
+                width: 300px;
+            }
+
+            // Mobile 
+            @media screen and (max-width: 375px) {
+                margin: 26px 0 0;
+                }
+
+            #artist-container{
+                width: 445px;
+                height: 128px;
+                padding-left: 96px;
+
+                // Mobile
+                @media screen and (max-width: 375px) {
+                    width: 282px;
+                    height: 64px;
+                    padding: 16px;
+                }
+
+                img{
+                    object-fit: cover;
+                     
+                    //Mobile
+                    @media screen and (max-width: 375px) {
+                        width: 64px;
+
+                    }
+                }
+            }
+        }
+
+        #info{
+            display: flex;
+            flex-direction: column;
+            position: absolute;
+            margin-left: 403px;
+            padding: 0 65px 65px 65px;
+            width: 445px;
+            z-index: 4;
+            background-color: $white-color;
+            text-align: left;
+
+            // Tablet
+            @media screen and (max-width: 768px) {
+                margin-left: 243px;
+            }
+              
+            // Mobile
+            @media screen and (max-width: 375px) {
+                width: 282px;
+                margin-left: 0;
+                margin-top: 224px;
+                padding: 24px 24px 0;
+            }
+            h4{
+                display: inline;
+                font-weight: 700;
+                font-size: 56px;
+                line-height: 115%;
+                margin-bottom: 24px;
+
+                // Mobile
+                @media screen and (max-width: 375px) {
+                        font-size: 24px;
+                        margin-bottom: 8px;
+                }
+            }
+
+            h5{
+                font-weight: 400;
+                font-size: 15px;
+                line-height: 135%;
+                color: $grey-400;
+            }
+        }
+    }
+
+    #description-container{
+        position: relative;
+        width: 520px;
+        max-width: 648px;
+        height: 565px;
+
+        // Tablet 
+        @media screen and (max-width: 768px) {
+            width: 688px;
+            height: 377px;
+        }
+
+        // Mobile
+        @media screen and (max-width: 375px) {
+            width: 327px;
+            height: 507px;
+        }
+
+        #year-container{
+            position: absolute;
+            z-index: 6;
+            width: 476px;
+            height: 230px;
+
+            //Mobile
+            @media screen and (max-width: 375px) {
+                margin: -22px 0 0 89px;
+            }
+
+            h6{
+                position: absolute;
+                //z-index: 6;
+                font-weight: 700;
+                font-size: 200px;
+                line-height: 115%;
+                letter-spacing: -0.2;
+                color: $grey-100;
+            
+                //Mobile 
+                @media screen and (max-width: 375px) {
+                    font-size: 100px;
+                }
+            }
+        }
+
+        #description{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: absolute;
+            z-index: 7;
+            width: 350px;
+            height: 455px;
+            margin-top: 110px;
+
+            // Tablet
+            @media screen and (max-width: 768px) {
+                width: 688px;
+                padding: 0 116px;
+                margin-top: 74px;
+                height: 303px;
+            }
+
+            //Mobile
+            @media screen and (max-width: 375px) {
+                width: 327px;
+                height: 464px;
+                padding: 0;
+                margin-top: 45px;
+            }
+
+            p{
+                font-weight: 700;
+                font-size: 14px;
+                line-height: 200%;
+                letter-spacing: -0.25px;
+                color: $grey-400;
+            }
+            a{
+                font-weight: 700;
+                font-size: 9px;
+                line-height: 125%;
+                letter-spacing: 2px;
+                color: $grey-400;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+#progress-track{
+    height: 2px;
+    width: 100%;
+    position: relative;
+    border-top: solid 1px $grey-200;
+
+    #progress-fill{
+        position: absolute;
+        border-top: solid 1px $black-color;
+    }
+}
+
+#control-bar-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 96px;
+    padding: 0 40px;
+    position: relative;
+
+    //Mobile
+    @media screen and (max-width: 375px) {
+        height: 72px;
+        padding: 16px 24px;
+    }
+
+    #display-control-bar{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 47px;
+
+        //Mobile
+        @media screen and (max-width: 375px) {
+            width: 326px;
+        }
+
+        #display{
+            display: flex;
+            flex-direction: column;
+            
+            strong{
+                margin-bottom: 8px;
+                font-weight: 700;
+                font-size: 18px;
+                line-height: 125%;
+                color: $black-color;
+
+                //Mobile
+                @media screen and (max-width: 375px) {
+                    font-size: 14px;
+                }
+            }
+            span{
+                font-weight: 400;
+                font-size: 13px;
+                line-height: 125%;
+                color: $grey-400;
+
+                //Mobile
+                @media screen and (max-width: 375px) {
+                    font-size: 10px;
+                }
+            }
+        }
+
+        #control{
+            display: flex;
+            justify-content: space-between;            
+            width: 90.69px;
+            height: 24px;
+            
+            //Mobile
+            @media screen and (max-width: 375px) {
+                width: 56px;
+            }
+            
+            button{
+                //Mobile
+                @media screen and (max-width: 375px) {
+                    width: 16px;
+                }
+            }
+
+            img{
+                //Mobile
+                @media screen and (max-width: 375px) {
+                    width: 16px;
+                }
+            }
+        }
+    }
+}

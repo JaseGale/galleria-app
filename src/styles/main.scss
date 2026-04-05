@@ -1,0 +1,21 @@
+//Base
+@use 'base/reset' ;
+@use 'base/typography';
+
+//Components
+@use 'components/control-buttons';
+@use 'components/slide-show-button';
+@use 'components/view-image-button';
+@use 'components/image-modal';
+
+//Layout 
+
+@use 'layout/header';
+@use 'layout/gallery';
+
+//Pages
+@use 'pages/artdetail';
+
+//Variables
+@use 'utils/variables.scss'
+

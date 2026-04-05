@@ -1,0 +1,13 @@
+@use "../utils/variables" as *;
+
+#control {
+    button{
+        border: none;
+        background-color: $white-color;
+        cursor: pointer;
+    }
+    
+    .disabled{
+        opacity: 0.5;
+    }
+}
