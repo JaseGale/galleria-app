@@ -173,3 +173,5 @@ function Gallery() {
     </Box>
   );
 }
+
+export default Gallery
